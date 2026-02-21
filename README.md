@@ -1,10 +1,21 @@
-- 👋 Hi, I’m @gtumminia
-- 👀 I’m interested in physical security...
-- 🌱 I’m currently learning cybersecurity...
-- 💞️ I’m looking to collaborate on Access control and CCTV...
-- 📫 How to reach me gtumminia@happysilica.com, cell# (973) 922-0248...
+# Baron + Particle.io Dashboard Kickoff
 
-<!---
-gtumminia/gtumminia is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I can help build a full control and monitoring workflow for your Particle-based Baron device.
+
+## What has started
+
+- A phase-based implementation plan is now documented in:
+  - `docs/particle-dashboard-plan.md`
+
+## Scope of this kickoff
+
+- Device telemetry schema proposal
+- Command contract proposal
+- Derived parameter strategy
+- Backend API shape
+- Security baseline
+- Firmware starter snippet
+
+## Next
+
+Share your product/device details and preferred stack so implementation can begin immediately.
